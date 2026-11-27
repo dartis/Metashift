@@ -1,0 +1,9 @@
+prefix=${pcfiledir}/@METASHIFT_PC_PREFIX@
+libdir=${prefix}/@CMAKE_INSTALL_LIBDIR@
+includedir=${prefix}/@CMAKE_INSTALL_INCLUDEDIR@
+
+Name: metashift
+Description: @PROJECT_DESCRIPTION@
+Version: @PROJECT_VERSION@
+Libs: -L${libdir} -lmetashift
+Cflags: -I${includedir} @CMAKE_CXX26_STANDARD_COMPILE_OPTION@ @METASHIFT_REFLECTION_FLAG@
