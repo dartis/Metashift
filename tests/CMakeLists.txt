@@ -2,6 +2,11 @@ function(metashift_add_test name)
   add_executable(${name} ${name}.cpp)
   target_link_libraries(${name} PRIVATE metashift::metashift)
   target_compile_options(${name} PRIVATE -Wall -Wextra -Wpedantic)
+  # Match the library's hidden visibility. Otherwise Apple's ld warns that the inline
+  # counters in check.hpp are "global weak symbols" accessed directly.
+  set_target_properties(${name} PROPERTIES
+    CXX_VISIBILITY_PRESET hidden
+    VISIBILITY_INLINES_HIDDEN ON)
   add_test(NAME ${name} COMMAND ${name})
 endfunction()
 
