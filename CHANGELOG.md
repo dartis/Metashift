@@ -7,6 +7,14 @@ All notable changes to Metashift are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-11-27
+
+### Fixed
+
+- Debug builds on macOS no longer print hundreds of `ld` warnings about the
+  weak symbol `check::checks`; the tests now use hidden visibility like the
+  library.
+
 ## [0.1.0] - 2026-11-27
 
 First public release.
@@ -61,5 +69,6 @@ First public release.
 - Building with libc++ fails: `metashift::object` holds a `std::vector` of an
   incomplete type, which libstdc++ accepts and libc++ rejects.
 
-[Unreleased]: https://github.com/dartis/Metashift/compare/v0.1.0...main
+[Unreleased]: https://github.com/dartis/Metashift/compare/v0.1.1...main
+[0.1.1]: https://github.com/dartis/Metashift/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/dartis/Metashift/releases/tag/v0.1.0

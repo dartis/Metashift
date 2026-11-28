@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 4.0...4.4)
 
 project(metashift
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Reflection-driven serialization for C++26: JSON, MessagePack, TOML and YAML"
   LANGUAGES CXX)
 

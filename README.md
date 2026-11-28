@@ -73,7 +73,7 @@ rejects it. This will be fixed before Clang support lands.
 include(FetchContent)
 FetchContent_Declare(metashift
   GIT_REPOSITORY https://github.com/dartis/Metashift.git
-  GIT_TAG        v0.1.0
+  GIT_TAG        v0.1.1
   SYSTEM)
 FetchContent_MakeAvailable(metashift)
 
